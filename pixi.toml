@@ -1,0 +1,11 @@
+[workspace]
+authors = ["mooimanli2 <manlizhao@tudelft.nl>"]
+channels = ["conda-forge"]
+name = "Eindproject"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+jupytext = ">=1.19.7,<2"
