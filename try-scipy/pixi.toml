@@ -1,0 +1,11 @@
+[workspace]
+authors = ["mooimanli2 <manlizhao@tudelft.nl>"]
+channels = ["conda-forge"]
+name = "try-scipy"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+scipy = ">=1.18.1,<2"
